@@ -89,13 +89,7 @@ body {
   height: auto;
   pointer-events: none;
 }
-.sprout .stem {
-  stroke: var(--gold);
-  stroke-width: 2.5;
-  fill: none;
-  stroke-linecap: round;
-}
-.sprout path:not(.stem) { fill: var(--gold); }
+.sprout path { fill: var(--gold); }
 .footer-logo {
   font-family: var(--font-body);
   font-weight: 700;
